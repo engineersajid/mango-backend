@@ -1,0 +1,86 @@
+{
+  "Amrapali": {
+    "name": "Amrapali",
+    "origin": "India",
+    "taste": "Sweet and rich",
+    "season": "June to July",
+    "description": "A hybrid mango variety developed in India known for its sweetness and small size."
+  },
+  "Banana": {
+    "name": "Banana Mango",
+    "origin": "Bangladesh",
+    "taste": "Mildly sweet",
+    "season": "May to June",
+    "description": "Named for its banana-like shape, this mango is smooth and slightly tangy in flavor."
+  },
+  "Bari 4": {
+    "name": "Bari 4",
+    "origin": "Bangladesh Agricultural Research Institute",
+    "taste": "Balanced sweetness",
+    "season": "June",
+    "description": "A research-developed mango variety cultivated for high yield and disease resistance."
+  },
+  "Fazli": {
+    "name": "Fazli",
+    "origin": "Rajshahi, Bangladesh",
+    "taste": "Moderately sweet",
+    "season": "Late July to August",
+    "description": "Large-sized mango popular for its use in juice and pulp industries."
+  },
+  "Gopalbhog": {
+    "name": "Gopalbhog",
+    "origin": "Rajshahi, Bangladesh",
+    "taste": "Sweet and juicy",
+    "season": "May to June",
+    "description": "One of the earliest mangoes of the season, loved for its rich flavor and fiberless pulp."
+  },
+  "Govindobhog": {
+    "name": "Govindobhog",
+    "origin": "India",
+    "taste": "Sweet",
+    "season": "June",
+    "description": "A regional mango with limited production, known for its unique flavor."
+  },
+  "Harivanga": {
+    "name": "Harivanga",
+    "origin": "Rangpur, Bangladesh",
+    "taste": "Sweet and juicy",
+    "season": "July",
+    "description": "A highly demanded variety with firm flesh and no fiber."
+  },
+  "Himsagar": {
+    "name": "Himsagar",
+    "origin": "West Bengal, India",
+    "taste": "Sweet and aromatic",
+    "season": "May to June",
+    "description": "Famous for its juicy texture and fiberless rich sweetness."
+  },
+  "Khrishapat": {
+    "name": "Khrishapat",
+    "origin": "Chapainawabganj, Bangladesh",
+    "taste": "Sweet",
+    "season": "May to June",
+    "description": "Known for its excellent taste and medium size, this mango is very popular in north-west Bangladesh."
+  },
+  "Langra": {
+    "name": "Langra",
+    "origin": "Varanasi, India",
+    "taste": "Tangy-sweet",
+    "season": "July",
+    "description": "Langra has a green skin and tangy pulp, a favorite in India and Bangladesh."
+  },
+  "Ranibhog": {
+    "name": "Ranibhog",
+    "origin": "Bangladesh",
+    "taste": "Sweet and juicy",
+    "season": "June to July",
+    "description": "Royal in name and taste, Ranibhog is a delightful mango variety enjoyed across the country."
+  },
+  "Sundari": {
+    "name": "Sundari",
+    "origin": "Bangladesh",
+    "taste": "Sweet and fleshy",
+    "season": "Mid-June",
+    "description": "Known for its golden color and fragrance, Sundari is a seasonal treat."
+  }
+}
